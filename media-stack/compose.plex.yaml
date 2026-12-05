@@ -4,7 +4,7 @@ networks:
 
 services:
   plex:
-    image: ghcr.io/linuxserver/plex:1.43.5
+    image: ghcr.io/linuxserver/plex:1.43.6
     container_name: plex
     user: ${UID}:${GID}
     devices:
